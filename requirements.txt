@@ -1,0 +1,8 @@
+# kit.py 依赖清单
+# kit.py 只用 Python 标准库，不需要安装任何第三方包。
+# 支持 Python 3.8+（使用了 from __future__ import annotations / ThreadingHTTPServer）
+#
+# 运行方式：
+#   export TELEGRAM_BOT_TOKEN="1234567:AA..."
+#   export TELEGRAM_CHAT_ID="123456789"
+#   python3 kit.py --port 8080
